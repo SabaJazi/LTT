@@ -21,7 +21,6 @@ This project implements a non-invasive, algorithmic alternative:
 
 ## Methodology & Pipeline
 
-![Tracking Pipeline](assets/pipeline.png)
 
 1. **Volumetric Preprocessing & ROI Extraction:** Isolates the target tumor region across 3D imaging frames using OpenCV / MATLAB image processing routines.
 2. **State Formulation:** Defines a 6D state vector $\mathbf{x}_k = [x, y, z, v_x, v_y, v_z]^T$ capturing 3D spatial coordinates and instantaneous velocity.
